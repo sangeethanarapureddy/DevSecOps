@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3-Tier DevSecOps Project
 
 This repository contains a simple Node.js API and a React client used for a user management demo. Follow the steps below to get the project running locally.
@@ -29,3 +30,7 @@ This repository contains a simple Node.js API and a React client used for a user
 5. Open `http://localhost:3000` in your browser to use the application.
 
 The client now displays an animated banner welcoming you to **DevOps Shack**.
+=======
+# DevSecOps
+My devsecops project
+>>>>>>> 41e42dae3bacd84eaba7d1905df6e8a7946e9bf8
